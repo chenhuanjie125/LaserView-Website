@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en" data-language="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-title-en="Support — Laser View" data-title-zh="技术支持 — Laser View">Support — Laser View</title>
+  <meta name="description" content="Install Laser View, check Finder extensions, explore verified LightBurn formats and contact ShowLeafy support." data-content-en="Install Laser View, check Finder extensions, explore verified LightBurn formats and contact ShowLeafy support." data-content-zh="了解 Laser View 的安装、Finder 扩展、已验证的 LightBurn 格式及技术支持。">
+  <link rel="canonical" href="https://laser.showleafy.com/support/">
+  <meta name="theme-color" content="#f8f7f2">
+  <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+  <script src="../assets/language.js"></script>
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main"><span data-show-lang="en">Skip to content</span><span data-show-lang="zh-Hans">跳至正文</span></a>
+  <header class="site-header shell"><div class="header-inner">
+    <a class="brand" href="../" aria-label="Laser View home" data-aria-en="Laser View home" data-aria-zh="Laser View 主页"><span class="brand-mark" aria-hidden="true"><i></i></span>Laser View</a>
+    <nav class="main-nav" aria-label="Main navigation" data-aria-en="Main navigation" data-aria-zh="主导航">
+      <a href="../"><span data-show-lang="en">Home</span><span data-show-lang="zh-Hans">主页</span></a>
+      <a href="./" aria-current="page"><span data-show-lang="en">Support</span><span data-show-lang="zh-Hans">支持</span></a>
+      <a href="../privacy/"><span data-show-lang="en">Privacy</span><span data-show-lang="zh-Hans">隐私</span></a>
+    </nav>
+    <div class="language-picker"><button class="language-toggle" type="button" data-language-toggle hidden><span data-show-lang="en" lang="zh-Hans">中文</span><span data-show-lang="zh-Hans" lang="en">English</span></button></div>
+  </div></header>
+  <main id="main" class="shell">
+    <article class="document">
+      <header class="document-header"><h1><span data-show-lang="en">Support</span><span data-show-lang="zh-Hans">技术支持</span></h1><p class="lede"><span data-show-lang="en">Get Laser View working in Finder, check which projects can be previewed, and find help when something looks wrong.</span><span data-show-lang="zh-Hans">了解如何在 Finder 中使用 Laser View、查看支持的项目格式，并解决预览异常问题。</span></p></header>
+      <nav class="contents" aria-label="On this page" data-aria-en="On this page" data-aria-zh="本页目录"><a href="#setup"><span data-show-lang="en">Setup</span><span data-show-lang="zh-Hans">安装与使用</span></a><a href="#formats"><span data-show-lang="en">Supported formats</span><span data-show-lang="zh-Hans">支持格式</span></a><a href="#limits"><span data-show-lang="en">Preview limits</span><span data-show-lang="zh-Hans">预览限制</span></a><a href="#troubleshooting"><span data-show-lang="en">Troubleshooting</span><span data-show-lang="zh-Hans">故障排查</span></a><a href="#contact"><span data-show-lang="en">Contact</span><span data-show-lang="zh-Hans">联系我们</span></a></nav>
+
+      <section id="setup">
+        <h2><span data-show-lang="en">Install and use Laser View</span><span data-show-lang="zh-Hans">安装与使用 Laser View</span></h2>
+        <div data-show-lang="en">
+          <p>Laser View is a Finder preview utility for <strong>Apple silicon Macs running macOS 15 or later</strong>. The app provides thumbnail and Quick Look extensions for LightBurn projects.</p>
+          <ol><li>After installing from the Mac App Store, open the installed app once. Keep one copy in your Applications folder.</li><li>In Finder, open a folder containing supported <code>.lbrn</code> or <code>.lbrn2</code> projects. Switch to icon view to see thumbnails.</li><li>Select a project and press <kbd>Space</kbd>. Scroll to zoom around the pointer and drag to pan the design.</li><li>To verify installation, open the app, use its built-in Quick Look example or go to Settings and select Check Thumbnail Service.</li></ol>
+          <p>If you need to open, change, save or send a job to a laser, use LightBurn. Your existing default editor can remain in place.</p>
+        </div>
+        <div data-show-lang="zh-Hans">
+          <p>Laser View 是适用于 <strong>macOS 15 或更新版本、Apple 芯片 Mac</strong> 的 Finder 预览工具，为 LightBurn 项目提供缩略图及快速查看扩展。</p>
+          <ol><li>从 Mac App Store 安装后，打开已安装的 App 一次。在“应用程序”文件夹中保留一份。</li><li>在 Finder 中打开含受支持 <code>.lbrn</code> 或 <code>.lbrn2</code> 项目的文件夹，切换至图标视图查看缩略图。</li><li>选中项目，按下 <kbd>空格</kbd> 键。使用鼠标滚轮以指针位置缩放，拖动平移画布。</li><li>需要验证安装时，打开 App 使用内置的空格快览示例，或在设置中选择“检查缩略图服务”。</li></ol>
+          <p>如需编辑、保存项目或执行激光加工，请使用 LightBurn。可保留原有的默认编辑程序。</p>
+        </div>
+      </section>
+
+      <section id="formats">
+        <h2><span data-show-lang="en">Supported formats</span><span data-show-lang="zh-Hans">已验证的格式范围</span></h2>
+        <div data-show-lang="en">
+          <p>Laser View recognises saved LightBurn projects by their content and version. Complete previews are verified for specific content in the following formats. A recognised version may still contain features that cannot be previewed.</p>
+          <div class="table-scroll"><table><thead><tr><th scope="col">Extension</th><th scope="col">Verified saved version</th><th scope="col">Preview scope</th></tr></thead><tbody>
+            <tr><td>.lbrn2</td><td>2.1.04 (Format 1)</td><td>Complete previews for verified designs, including supported geometry, paths, saved text outlines, layers and certain embedded images and masks.</td></tr>
+            <tr><td>.lbrn</td><td>2.1.04 (Format 0)</td><td>Complete previews for verified Legacy designs, including supported vector content, saved outlines and selected embedded images.</td></tr>
+            <tr><td>.lbrn2</td><td>1.4.04, 2.0.02, 2.0.05</td><td>Selected earlier projects can show a partial preview with an explanation.</td></tr>
+            <tr><td>.lbrn</td><td>0.9.16</td><td>Selected earlier projects can show a partial preview with an explanation.</td></tr>
+          </tbody></table></div>
+          <p>Other saved versions and LightBurn 2.2 multi-page files are outside the verified scope of the first release. The app may show a limited preview or an unsupported-version message.</p>
+        </div>
+        <div data-show-lang="zh-Hans">
+          <p>Laser View 根据项目的保存内容和版本进行识别。下列格式中的特定内容已经通过完整预览验证。版本识别成功后，文件中仍可能含有未支持的功能。</p>
+          <div class="table-scroll"><table><thead><tr><th scope="col">扩展名</th><th scope="col">已验证的保存版本</th><th scope="col">预览范围</th></tr></thead><tbody>
+            <tr><td>.lbrn2</td><td>2.1.04（格式 1）</td><td>已验证设计可完整预览，包括受支持的几何、路径、保存文字轮廓、图层及部分内嵌图片与遮罩。</td></tr>
+            <tr><td>.lbrn</td><td>2.1.04（格式 0）</td><td>已验证旧格式设计可完整预览，包括受支持的矢量、保存轮廓及部分内嵌图片。</td></tr>
+            <tr><td>.lbrn2</td><td>1.4.04、2.0.02、2.0.05</td><td>部分已验证的早期项目可显示部分预览，并说明原因。</td></tr>
+            <tr><td>.lbrn</td><td>0.9.16</td><td>部分已验证的早期项目可显示部分预览，并说明原因。</td></tr>
+          </tbody></table></div>
+          <p>其他保存版本和 LightBurn 2.2 多页项目不在首版已验证范围内。App 可能显示受限预览或版本不受支持的提示。</p>
+        </div>
+      </section>
+
+      <section id="limits">
+        <h2><span data-show-lang="en">Preview quality and limits</span><span data-show-lang="zh-Hans">预览质量与资源限制</span></h2>
+        <div data-show-lang="en">
+          <p>Laser View draws the project's saved design content. Missing text outlines, unsupported effects, unknown structures or damaged image data may result in an incomplete preview. Quick Look explains the reason where possible.</p>
+          <ul><li><strong>Project size:</strong> up to 16 MiB of input data.</li><li><strong>Embedded images:</strong> up to 2,000,000 pixels for an individual image and 2,000,000 pixels in total.</li><li><strong>Complexity:</strong> parsing, rendering and operating time are limited to protect Finder responsiveness. Complex projects may time out or be partially shown.</li></ul>
+          <div class="info-box"><strong>Before cutting or engraving</strong><p>Always verify the full design, layer operations, scale and machine settings in LightBurn. Preview images are for browsing and visual identification.</p></div>
+        </div>
+        <div data-show-lang="zh-Hans">
+          <p>Laser View 根据项目中已保存的设计内容绘制预览。文字缺少保存轮廓、未支持的效果、未知结构或损坏的图片数据都可能导致部分预览，快速查看会尽可能说明原因。</p>
+          <ul><li><strong>文件大小：</strong>输入数据上限为 16 MiB。</li><li><strong>内嵌图片：</strong>单张图片最多 2,000,000 像素，累计最多 2,000,000 像素。</li><li><strong>复杂度：</strong>解析、渲染和处理时间有资源限制，以保障 Finder 响应。复杂项目可能显示超时或部分预览。</li></ul>
+          <div class="info-box"><strong>切割或雕刻前</strong><p>请在 LightBurn 中核对完整设计、图层加工操作、比例和设备参数。预览图用于文件浏览和视觉识别。</p></div>
+        </div>
+      </section>
+
+      <section class="faq" id="troubleshooting">
+        <h2><span data-show-lang="en">Troubleshooting</span><span data-show-lang="zh-Hans">常见问题与排查</span></h2>
+        <div data-show-lang="en">
+          <details open><summary>Finder shows generic file icons. What should I check?</summary><p>Open Laser View once, then open System Settings → General → Login Items &amp; Extensions. Under extensions by category, check Quick Look and enable the Laser View preview and thumbnail extensions. Close and reopen the Finder preview. A generic icon alone does not mean a file is damaged.</p><p>The app's settings include a thumbnail service check. For more about Finder extensions, see <a href="https://support.apple.com/guide/mac-help/mtusr003/mac">Apple's extension settings guide</a>.</p></details>
+          <details><summary>Space does not show a project preview.</summary><p>Check that the Quick Look extension is enabled, then try the built-in example from the app's home screen. For a particular project, see the supported version list and check whether the file opens in LightBurn. Restarting Finder or reopening the preview after an update may help.</p></details>
+          <details><summary>The preview is partial, empty or times out.</summary><p>Open the project in the app or Quick Look to read the reason. The file may contain unsupported features, missing saved text outlines or damaged data; it may also exceed a resource limit. Open the original in LightBurn for a complete inspection. Keep the original file when creating a newer-version copy.</p></details>
+          <details><summary>Can I edit or convert a project?</summary><p>Laser View is a viewing utility. It reads projects locally, does not save changes to the original project, and does not replace LightBurn's editing or machine controls.</p></details>
+        </div>
+        <div data-show-lang="zh-Hans">
+          <details open><summary>Finder 显示通用文件图标，如何排查？</summary><p>先打开 Laser View 一次，再前往系统设置 → 通用 → 登录项与扩展。在按类别显示的扩展中，找到“快速查看”并启用 Laser View 的预览和缩略图扩展。关闭并重新打开 Finder 快览。仅显示通用图标不代表文件已经损坏。</p><p>App 设置中提供缩略图服务检查。可参考 Apple 的<a href="https://support.apple.com/zh-cn/guide/mac-help/mtusr003/mac">扩展设置指南</a>。</p></details>
+          <details><summary>按空格无法显示项目预览怎么办？</summary><p>检查快速查看扩展是否启用，然后使用 App 首页的内置示例测试服务。针对单个项目请核对支持版本，并确认文件能否在 LightBurn 打开。更新后重新打开快览或重启 Finder，也可能帮助恢复显示。</p></details>
+          <details><summary>预览显示不完整、空白或超时怎么办？</summary><p>在 App 或快速查看中打开项目，查看具体原因。文件可能包含未支持的效果、缺少保存的文字轮廓或损坏数据，也可能超过资源限制。请在 LightBurn 中完整检查原项目；另存新版项目时保留原始文件。</p></details>
+          <details><summary>Laser View 能编辑或转换项目吗？</summary><p>Laser View 是设计查看工具，文件仅在本机只读处理，原项目不会被修改。项目编辑及设备控制请继续使用 LightBurn。</p></details>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="contact-card">
+          <h2><span data-show-lang="en">Contact ShowLeafy support</span><span data-show-lang="zh-Hans">联系 ShowLeafy 技术支持</span></h2>
+          <div data-show-lang="en"><p>Need help, have feedback, or want to report a compatibility issue? Please email us with the version of macOS, your Mac model, the Laser View version, file extension and saved LightBurn version if known, and a short description or error message.</p><p>Send a project file only if necessary and after agreeing on how it will be used. Avoid sharing private or customer designs when a description or a small example will suffice.</p></div>
+          <div data-show-lang="zh-Hans"><p>如需帮助、反馈或报告兼容问题，请在邮件中提供 macOS 版本、Mac 型号、Laser View 版本、文件扩展名和已知的 LightBurn 保存版本，并简要说明现象或错误提示。</p><p>仅在确有必要且明确文件用途后发送项目。如果问题描述或小型示例已足够，请避免发送私人或客户设计。</p></div>
+          <p class="contact-address"><a href="mailto:support@showleafy.com">support@showleafy.com</a></p>
+          <a class="button" href="mailto:support@showleafy.com?subject=Laser%20View%20support"><span data-show-lang="en">Email support</span><span data-show-lang="zh-Hans">发送支持邮件</span> →</a>
+        </div>
+        <p class="independence-note"><span data-show-lang="en">Laser View is an independent utility by ShowLeafy. It is not affiliated with or endorsed by LightBurn.</span><span data-show-lang="zh-Hans">Laser View 是 ShowLeafy 开发的独立工具，与 LightBurn 官方无关联，也不代表 LightBurn 官方认可。</span></p>
+      </section>
+    </article>
+  </main>
+  <footer class="site-footer shell"><div class="footer-inner"><a class="footer-brand" href="../">Laser View</a><span>© 2026 ShowLeafy</span><div class="footer-links"><a href="mailto:support@showleafy.com">support@showleafy.com</a><a href="./"><span data-show-lang="en">Support</span><span data-show-lang="zh-Hans">支持</span></a><a href="../privacy/"><span data-show-lang="en">Privacy</span><span data-show-lang="zh-Hans">隐私</span></a></div></div></footer>
+</body>
+</html>
