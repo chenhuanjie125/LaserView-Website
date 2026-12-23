@@ -29,13 +29,13 @@ python3 -B -m http.server 8765 --bind 127.0.0.1 --directory 主页
 
 访问 `http://127.0.0.1:8765/`。使用静态 HTTP 服务可验证页面之间的语言偏好、相对链接及目录路由。
 
-## 后续 GitHub Pages 发布
+## GitHub Pages 发布
 
-1. 仅将本文件夹中的网站内容发布到独立的 Laser View 官网仓库或已配置的 Pages 构建产物中。若采用独立网站仓库，将本目录内容置于发布分支根目录，保留 `.nojekyll`、`CNAME` 及两个子目录。
-2. 在 GitHub 仓库的 Settings → Pages 中选择对应发布源。配置自定义域名 `laser.showleafy.com`，根据实际 GitHub Pages 站点配置 DNS，验证域名后启用 HTTPS。
-3. 验证下面三个正式 HTTPS URL，尤其是没有登录的公开访问、浏览器语言切换、移动端布局与邮箱链接。
+站点已发布于 [LaserView-Website](https://github.com/chenhuanjie125/LaserView-Website)，发布源为 `main` 分支根目录。腾讯云 DNSPod 的 `laser` CNAME 指向 `chenhuanjie125.github.io`，GitHub Pages 自定义域名为 `laser.showleafy.com`。
 
-发布时参考 [GitHub Pages 官方指南](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) 和 [配置自定义域名](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)。本目录的 CNAME 只是未来发布配置，实际 DNS 和 GitHub Pages 尚未变更。
+更新时仅同步本目录网站内容至官网仓库，保留 `.nojekyll`、`CNAME` 及两个子目录。部署后重新验证下面三个正式 HTTPS URL、浏览器语言切换、移动端布局与邮箱链接。
+
+发布维护参考 [GitHub Pages 官方指南](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) 和 [配置自定义域名](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)。
 
 ## App Store Connect
 
@@ -52,6 +52,6 @@ Apple 要求 macOS App 的隐私政策 URL 和支持 URL 有效，营销 URL 可
 ## 上架前维护事项
 
 - 当前主页显示「即将在 Mac App Store 推出」。获得实际可访问的商店产品页面后，将该状态更新为有效的下载链接，保留支持格式入口。
-- 将 App 内的隐私政策和技术支持入口指向上述正式页面，待网站发布后复验打开与联系行为。
-- 隐私页按计划使用 GitHub Pages 托管，发布时确认实际托管、DNS 代理及任何统计或第三方组件是否与政策一致；如有所变化先更新政策。确认 ShowLeafy 的支持邮件可接收，并核对当地法规要求的联系资料。
+- App 内的隐私政策和技术支持入口已指向上述正式页面，更新时复验打开与联系行为。
+- 隐私页使用 GitHub Pages 托管。托管方式、DNS 代理或统计及第三方组件变化时更新政策。确认 ShowLeafy 的支持邮件可接收，并核对当地法规要求的联系资料。
 - 保存版本、格式范围与资源限制以项目 `docs/FORMAT_SUPPORT_MATRIX.md` 中冻结的首版公开范围为依据。新增或调整兼容能力时同时更新网站及 App 内帮助。
