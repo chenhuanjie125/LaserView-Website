@@ -10,11 +10,12 @@
   <meta property="og:title" content="Laser View — LightBurn project previews for Mac">
   <meta property="og:description" content="See your laser designs in Finder. Local, read-only previews for verified .lbrn and .lbrn2 projects.">
   <meta property="og:url" content="https://laser.showleafy.com/">
-  <meta property="og:image" content="https://laser.showleafy.com/assets/images/mounting-plate.png">
+  <meta property="og:image" content="https://laser.showleafy.com/assets/images/macos-quick-look.png">
   <meta name="theme-color" content="#f8f7f2">
   <link rel="icon" href="assets/images/favicon.png" type="image/png">
   <script src="assets/language.js"></script>
-  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/site.css?v=screenshots">
+  <script src="assets/screenshots.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main"><span data-show-lang="en">Skip to content</span><span data-show-lang="zh-Hans">跳至正文</span></a>
@@ -44,29 +45,18 @@
       </div>
 
       <figure class="preview-figure">
-        <div class="finder-window" aria-label="Illustration of project thumbnails and a selected project preview" data-aria-en="Illustration of project thumbnails and a selected project preview" data-aria-zh="项目缩略图与所选设计快览的示意图" role="img">
-          <div class="window-toolbar" aria-hidden="true">
-            <div class="window-dots"><i></i><i></i><i></i></div>
-            <div class="window-title"><span data-show-lang="en">Laser Projects</span><span data-show-lang="zh-Hans">激光项目</span></div>
-            <div class="window-view"><i></i><i></i><i></i><i></i></div>
+        <div class="screenshot-track" id="product-screenshots" tabindex="0" role="group" aria-label="Product screenshots" data-aria-en="Product screenshots" data-aria-zh="产品截图">
+          <div class="screenshot-slide">
+            <img src="assets/images/macos-quick-look.png" width="1672" height="941" draggable="false" alt="macOS desktop with a LightBurn bicycle and gear design open in Quick Look over Finder" data-alt-en="macOS desktop with a LightBurn bicycle and gear design open in Quick Look over Finder" data-alt-zh="macOS 桌面上，Finder 前方的快览窗口展示自行车和齿轮的 LightBurn 设计">
           </div>
-          <div class="finder-content" aria-hidden="true">
-            <div class="finder-sidebar"><strong><span data-show-lang="en">FAVOURITES</span><span data-show-lang="zh-Hans">个人收藏</span></strong><div><span data-show-lang="en">Recents</span><span data-show-lang="zh-Hans">最近使用</span></div><div><span data-show-lang="en">Desktop</span><span data-show-lang="zh-Hans">桌面</span></div><div><span data-show-lang="en">Documents</span><span data-show-lang="zh-Hans">文稿</span></div><div><span data-show-lang="en">Downloads</span><span data-show-lang="zh-Hans">下载</span></div><span class="sidebar-selected"><span data-show-lang="en">Laser Projects</span><span data-show-lang="zh-Hans">激光项目</span></span></div>
-            <div class="file-grid">
-              <div class="file selected"><img src="assets/images/mounting-plate.png" alt="" width="314" height="198"><span class="file-name">Plate.lbrn2</span></div>
-              <div class="file"><img src="assets/images/ring-jig.png" alt="" width="214" height="214"><span class="file-name">Ring.lbrn</span></div>
-              <div class="file"><img src="assets/images/spacer-strip.png" alt="" width="314" height="146"><span class="file-name">Spacer.lbrn2</span></div>
-              <div class="file"><img src="assets/images/sample-grid.png" alt="" width="260" height="214"><span class="file-name">Grid.lbrn2</span></div>
-            </div>
-            <div class="finder-preview">
-              <div class="preview-artwork"><img src="assets/images/mounting-plate.png" alt="" width="314" height="198"></div>
-              <div><div class="preview-file">Plate.lbrn2</div><div class="preview-subtitle"><span data-show-lang="en">LightBurn project</span><span data-show-lang="zh-Hans">LightBurn 项目</span></div></div>
-              <div class="preview-key"><kbd><span data-show-lang="en">space</span><span data-show-lang="zh-Hans">空格</span></kbd><span data-show-lang="en">Quick Look</span><span data-show-lang="zh-Hans">快速查看</span></div>
-            </div>
+          <div class="screenshot-slide">
+            <img src="assets/images/finder-thumbnails.png" width="1282" height="742" draggable="false" alt="Finder showing LightBurn project thumbnails and a preview of the selected project" data-alt-en="Finder showing LightBurn project thumbnails and a preview of the selected project" data-alt-zh="Finder 中的 LightBurn 项目缩略图，以及右侧所选项目的预览">
           </div>
-          <div class="window-footer" aria-hidden="true"><span data-show-lang="en">Illustrative Finder view</span><span data-show-lang="zh-Hans">Finder 操作示意</span></div>
         </div>
-        <figcaption><span data-show-lang="en">Illustration using original project designs rendered by Laser View.</span><span data-show-lang="zh-Hans">使用 Laser View 实际渲染的自制项目设计示意。</span></figcaption>
+        <figcaption class="screenshot-controls" role="group" aria-label="Choose a screenshot" data-aria-en="Choose a screenshot" data-aria-zh="切换截图" hidden>
+          <button type="button" aria-controls="product-screenshots" aria-current="true"><span data-show-lang="en">Quick Look</span><span data-show-lang="zh-Hans">macOS 快览</span></button>
+          <button type="button" aria-controls="product-screenshots"><span data-show-lang="en">Finder thumbnails</span><span data-show-lang="zh-Hans">Finder 缩略图</span></button>
+        </figcaption>
       </figure>
     </section>
 
